@@ -1,0 +1,14 @@
+# Constraints file to resolve dependency conflicts
+opentelemetry-exporter-prometheus<1.12.0
+opentelemetry-exporter-otlp>=1.37.0
+opentelemetry-sdk>=1.37.0
+opentelemetry-exporter-otlp-proto-grpc>=1.37.0
+opentelemetry-instrumentation-grpc>=0.58b0
+opentelemetry-instrumentation-fastapi>=0.58b0
+protobuf<6,>=3.20
+jina==3.34.0
+docarray==0.21.1
+google-generativeai>=0.7.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+python-multipart>=0.0.17

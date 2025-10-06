@@ -1,0 +1,19 @@
+streamlit==1.38.0
+google-generativeai==0.7.0
+supabase==2.9.0
+jina==3.34.0
+numpy==1.26.4
+scikit-learn==1.5.1
+python-dotenv==1.0.1
+requests==2.32.3
+fastapi==0.115.0
+uvicorn==0.32.0
+python-multipart==0.0.17
+# Additional dependencies that might be needed
+docarray==0.21.1
+opentelemetry-sdk>=1.37.0
+opentelemetry-exporter-otlp-proto-grpc>=1.37.0
+opentelemetry-instrumentation-grpc>=0.58b0
+opentelemetry-instrumentation-fastapi>=0.58b0
+protobuf>=3.20,<6
+grpcio-health-checking>=1.49.0

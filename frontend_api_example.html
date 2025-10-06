@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project API Key Frontend Example</title>
+</head>
+<body>
+    <h1>Project API Key Frontend Example</h1>
+    <button id="testButton">Test API Key</button>
+    <div id="result"></div>
+
+    <script>
+        // Your permanent project API key
+        const PROJECT_API_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlfaWQiOiI0RUFPbFFFc2tLdUxYanBCRzBpYWJBIiwibmFtZSI6Ik15IFBlcm1hbmVudCBQcm9qZWN0IEtleSIsImlhdCI6MTc1OTY1ODQ5MywiZXhwIjoxNzkxMTk0NDkzfQ.uDV0ys5ESMCW1da2xEOB_YOogKG9K4mhDPrdmH3LUp0';
+        
+        document.getElementById('testButton').addEventListener('click', async () => {
+            try {
+                // Example of using the project API key to call your backend
+                const response = await fetch('http://localhost:8000/status', {
+                    method: 'GET',
+                    headers: {
+                        'Authorization': `Bearer ${PROJECT_API_KEY}`,
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                const data = await response.json();
+                document.getElementById('result').innerHTML = `
+                    <h3>API Response:</h3>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('result').innerHTML = `
+                    <h3>Error:</h3>
+                    <pre>${error.message}</pre>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>
